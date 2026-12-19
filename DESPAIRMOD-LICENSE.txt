@@ -1,0 +1,7 @@
+DespairMod
+Copyright (c) 2026 Qmember
+All rights reserved.
+
+This notice applies to original DespairMod code and assets.
+Minecraft, Minecraft Forge, and any third-party materials remain subject
+to their respective notices and license terms.

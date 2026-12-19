@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TNT",
+    "SOS",
+    "TNT"
+  ],
+  "key": {
+    "T": { "item": "minecraft:ghast_tear" },
+    "N": { "item": "minecraft:nether_bricks" },
+    "S": { "item": "minecraft:soul_sand" },
+    "O": { "item": "minecraft:crying_obsidian" }
+  },
+  "result": {
+    "item": "despairmod:despair_remnant",
+    "count": 1
+  }
+}

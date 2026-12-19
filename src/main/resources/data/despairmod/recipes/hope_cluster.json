@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FFF",
+    "AGB",
+    "FFF"
+  ],
+  "key": {
+    "F": { "item": "despairmod:hope_fragment" },
+    "A": { "item": "minecraft:enchanted_golden_apple" },
+    "G": { "item": "minecraft:nether_star" },
+    "B": { "item": "minecraft:dragon_head" }
+  },
+  "result": {
+    "item": "despairmod:hope_cluster",
+    "count": 1
+  }
+}

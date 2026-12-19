@@ -1,0 +1,44 @@
+{
+  "stage_1": {
+    "category": "master",
+    "sounds": [
+      "despairmod:stage_1"
+    ]
+  },
+  "stage_2_to_4": {
+    "category": "master",
+    "sounds": [
+      "despairmod:stage_2_to_4"
+    ]
+  },
+  "stage_5_to_7": {
+    "category": "master",
+    "sounds": [
+      "despairmod:stage_5_to_7"
+    ]
+  },
+  "stage_8_to_9": {
+    "category": "master",
+    "sounds": [
+      "despairmod:stage_8_to_9"
+    ]
+  },
+  "stage_10": {
+    "category": "master",
+    "sounds": [
+      "despairmod:stage_10"
+    ]
+  },
+  "despair_remnant": {
+    "category": "player",
+    "sounds": [
+      "despairmod:despair_remnant"
+    ]
+  },
+  "hope_cluster": {
+    "category": "player",
+    "sounds": [
+      "despairmod:hope_cluster"
+    ]
+  }
+}
